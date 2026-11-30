@@ -137,6 +137,32 @@ h2{font-size:1.65rem;text-shadow:0 2px 0 #fff,0 4px 10px rgba(255,143,181,.45)}
 @keyframes tp{from{transform:translate(-50%,-50%) scale(.3)}to{transform:translate(-50%,-110%) scale(1.8) rotate(90deg);opacity:0}}
 @media (prefers-reduced-motion:reduce){.bl,.sp,.shine,.gl{animation:none}}
 #cbSvg .tws{fill:#ffd34d;font-size:14px;transform-box:fill-box;transform-origin:center;animation:tw 2.4s ease-in-out infinite}
+
+/* ===== iPhone 17 Pro Max (440x956 pt) / portrait phones ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{touch-action:manipulation;overscroll-behavior:none}
+@media (max-width:600px) and (orientation:portrait){
+  body{gap:14px}
+  /* สัดส่วนสมุดเตี้ยลง (กว้าง:สูง = 7:8) */
+  #stage{width:min(98vw,calc((100dvh - 150px)*.9));aspect-ratio:7/8}
+  .front{padding:22px 10px 22px 28px}
+  .back{padding:22px 28px 22px 12px}
+  .polaroid{width:92%;margin:0 auto}
+  .cover h2:first-child{font-size:1.4rem;letter-spacing:3px}
+  .cover h1{font-size:2rem;line-height:1.15}
+  .cover .sub{font-size:1rem}
+  .cover .hint{font-size:.85rem;margin-top:20px!important}
+  h2{font-size:1.12rem;line-height:1.35;margin-bottom:8px;text-wrap:balance}
+  .txt{font-size:.88rem;line-height:30px;text-wrap:pretty}
+  .cap{font-size:.85rem}
+  .cake{font-size:42px}
+  .pic{font-size:2rem}
+  #nav{padding:6px 16px;gap:12px}
+  #nav button{width:46px;height:46px}
+  #dots i{width:8px;height:8px}
+  #dots i.on{width:22px}
+  .bl{width:36px;height:46px}
+}
 </style>
 </head>
 <body>
